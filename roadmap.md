@@ -86,3 +86,6 @@ jaybulb.com purchase. Not a blocker for current work.
 
 ## Ingested 2026-11-13
 - [ ] Finish the rename sweep with the `rename` skill: repo, README, landing, pan.jaybulb.com, docs. Store and device already say Conics.
+
+## Ingested 2026-11-18
+- [ ] Stale name on the App Store.
