@@ -88,3 +88,10 @@ jaybulb.com purchase. Not a blocker for current work.
 - [ ] Finish the rename sweep with the `rename` skill: repo, README, landing, pan.jaybulb.com, docs. Store and device already say Conics.
 
 ## Ingested 2026-11-18
+
+## Ingested 2026-11-23
+
+- [ ] **Pan**: Awesome app
+  - What’s the next steps?
+  - /loop to v10 etc?
+  - While running /mobbin etc?
