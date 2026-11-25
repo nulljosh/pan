@@ -111,7 +111,7 @@ struct ContentView: View {
 
     private var homeButton: some View {
         Button { transform = GraphTransform() } label: {
-            Image(systemName: "house")
+            Image(systemName: "house").accessibilityLabel("Home")
                 .foregroundStyle(Theme.text)
                 .frame(width: 44, height: 44)
                 .panGlass(in: Circle())
@@ -138,7 +138,7 @@ struct ContentView: View {
     // pinch and drag already live in GraphView.
     private var exportButton: some View {
         Button(action: exportGraph) {
-            Image(systemName: "square.and.arrow.up")
+            Image(systemName: "square.and.arrow.up").accessibilityLabel("Share")
                 .foregroundStyle(Theme.text)
                 .frame(width: 44, height: 44)
                 .panGlass(in: Circle())

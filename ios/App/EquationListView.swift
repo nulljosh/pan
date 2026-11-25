@@ -185,7 +185,7 @@ struct EquationRowView: View {
                 HStack(spacing: 10) {
                     Button { onTogglePlay(slider.name) } label: {
                         Image(systemName: isPlaying ? "pause.fill" : "play.fill")
-                            .font(.system(size: 12))
+                            .font(.caption)
                             .foregroundStyle(isPlaying ? Theme.accentText : Theme.text)
                             .frame(width: 32, height: 32)
                             .background(Theme.fill, in: Circle())
