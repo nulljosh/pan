@@ -91,3 +91,6 @@ jaybulb.com purchase. Not a blocker for current work.
   - What’s the next steps?
   - /loop to v10 etc?
   - While running /mobbin etc?
+
+## Ingested 2026-12-07
+- [ ] (Note "Conics") Stale name.
