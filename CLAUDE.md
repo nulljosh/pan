@@ -1,6 +1,6 @@
 # Pan
 
-v2.0.0, Desmos-style graphing calculator. Web + iOS + macOS, with a small stateless HTTP API.
+Desmos-style graphing calculator. Web + iOS + macOS, with a small stateless HTTP API.
 
 ## Run
 
