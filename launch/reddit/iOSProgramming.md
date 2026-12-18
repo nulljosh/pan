@@ -7,4 +7,4 @@ Pan is a graphing calculator, rewritten from a WKWebView shell to native SwiftUI
 
 The part I'm proudest of is implicit equations. x^2 + y^2 = 25 doesn't fit y = f(x), so it's traced with marching squares over a coarse pixel grid, ported line for line from the JS version into Swift so both platforms draw the same curve. Canvas export goes through ImageRenderer and ShareLink, no UIActivityViewController branch needed for macOS.
 
-$0.99 on the App Store, free on the web. Happy to talk through the parser or the rendering approach if anyone's curious.
+Free on the App Store and on the web. Happy to talk through the parser or the rendering approach if anyone's curious.

@@ -319,7 +319,7 @@ struct GraphView: View {
             context.fill(dot, with: .color(Theme.graphBackground))
             context.stroke(dot, with: .color(Theme.axis), lineWidth: 2)
             if let probe {
-                let distance = hypot(at.x - probe.x, at.y - probe.y)
+                let distance = Double(hypot(at.x - probe.x, at.y - probe.y))
                 if distance < 22, distance < (nearest?.distance ?? .infinity) { nearest = (point, at, distance) }
             }
         }

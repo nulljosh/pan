@@ -4,15 +4,15 @@ How Pan makes money. The company plan is `REVENUE.md` in the Code root; the ledg
 
 ## Price and rail
 
-$0.99 upfront on the App Store (ASC 6794988370, store name Curvely), iPhone and Mac. Apple keeps 15%, so each sale pays about $0.84. The web app stays free.
+Free to download (ASC 6794988370), iPhone, iPad and Mac. From 2.1.0, Pan Pro is $1.99 a month or $14.99 a year after 3 free days, sold through the App Store. Apple keeps 15%. The web app stays free and has no Pro.
 
 ## What is actually sold
 
-The native graphing calculator: equations that persist between launches, PNG export, and the parser and the graph on the device. The code is ours, and nothing sold is someone else's content.
+More than one saved graph, sliders that play by themselves, and every ready-made pattern outside Spirals. Every kind of equation, any number at once, sliders you drag, image export and one saved graph stay free. The code is ours. Anyone who had Pan before 2.1.0 keeps everything (`ProPlan.hadItBefore`).
 
 ## Who pays and why
 
-A student or engineer who wants a graphing calculator on the phone and the Mac and keeps it once. It runs on the device, so the app costs us nothing to serve per user.
+A student or teacher who keeps a set of graphs and comes back to them.
 
 ## Cost to serve
 
@@ -24,26 +24,8 @@ No paid API. The math runs on the device. The only server is a stateless evaluat
 - 2026-10-21: renamed to Pan everywhere except the store listing, which still says Curvely (root CLAUDE.md).
 - Revenue: no verified number (the App Store Connect key cannot read sales yet).
 
-## Role in the company plan
-
-Catalogue. GTM.md lists it as a $0.99 app that is free on the web. It serves Stage 0 as one more proof that a dollar sells, and under Stage 2 it earns a place on the grid or is retired.
-
-## Next
-
-Once the Sales role is on the App Store Connect key, read the first month of Pan sales. No change until then.
-
-## Million, billion, trillion
-
-**A million.** Pan is the graphing calculator a million students keep, paid once, running on their own device.
-
-**A billion.** Pan is the default calculator on every Jaybulb device, with the math on the machine.
-
-**A trillion.** Pan is the math layer of the platform, with each person's equations kept on their own device.
-
 ## Change it
 
-`asc pricing schedule create --app 6794988370 --price 0.99 --base-territory USA --start-date YYYY-MM-DD`. Swap `--price 0.99` for `--free` to revert. No build, no review. Only with Joshua's yes in chat.
+Plan prices live in App Store Connect and in `ios/UITests/Pan.storekit`. Only with Joshua's yes in chat.
 
-Anyone who got Pan while it was free keeps it free.
-
-*ASC 6794988370. Verified 2026-11-02.*
+*ASC 6794988370. Verified 2026-12-18: free.*

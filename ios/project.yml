@@ -9,8 +9,8 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.9"
-    MARKETING_VERSION: "2.0.1"
-    CURRENT_PROJECT_VERSION: "202611070838"
+    MARKETING_VERSION: "2.1.0"
+    CURRENT_PROJECT_VERSION: "202612182000"
 
 targets:
   Grapher-iOS:
@@ -39,11 +39,31 @@ targets:
         # valid macOS entitlement and makes Mac profile creation fail outright.
         CODE_SIGN_ENTITLEMENTS[sdk=macosx*]: Grapher-macOS.entitlements
 
+  # Buys Pan Pro from a local test store. Run by .github/workflows/test.yml.
+  PanUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+        excludes: ["*.storekit"]
+      - path: UITests/Pan.storekit
+        buildPhase: resources
+    dependencies:
+      - target: Grapher-iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nulljosh.grapher.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Grapher-iOS
+
 schemes:
   Grapher-iOS:
     build:
       targets:
         Grapher-iOS: all
+        PanUITests: [test]
+    test:
+      targets: [PanUITests]
     run:
       config: Debug
     archive:

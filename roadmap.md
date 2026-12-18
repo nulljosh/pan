@@ -20,6 +20,10 @@ One major per batch, same rule as above: all three platforms, tests, live check,
 - v81-90 Engine and platforms: WebGPU rendering, interval-arithmetic plotting, adaptive sampling, million-point data, watchOS glance, tvOS presenting, Android via KMP, Windows and Linux PWA, the TUI grown up, Raycast extension.
 - v91-100 Finish: themes, an accessibility audit to AAA, 30 languages, onboarding tour, sonification v2, a scientific calculator mode, unit conversions, a finance mode, performance budget in CI, and a v100 retrospective on the landing.
 
+## 2.1.0 Pan Pro
+- [ ] Built: saved graphs, playing sliders and patterns. Submit in its turn (one submission a week); the iPhone draft in App Store Connect is 2.0.2, rename it to 2.1.0
+- [ ] Saved graphs on the web too (native only for now)
+
 ## v2.0.0 (Desmos basics), started 2026-10-21
 Each item lands on web, iOS and Mac together. Submit 2.0.0 once all are in and 1.2.6 has cleared review.
 
