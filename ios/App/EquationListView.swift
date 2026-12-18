@@ -89,7 +89,7 @@ struct EquationListView: View {
                 ForEach(patterns.filter { $0.category == patternCategory }, id: \.name) { pattern in
                     Button {
                         Task {   // the first category is free
-                            guard pattern.category == patternCategories[0] || (await pro.allows()) else { return }
+                            if pattern.category != patternCategories[0] { guard await pro.allows() else { return } }
                             pattern.rows.forEach(append)
                         }
                     } label: {

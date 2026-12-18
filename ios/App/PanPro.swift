@@ -77,7 +77,7 @@ struct SavedGraphsView: View {
                 }
                 chip("Save this graph") {
                     Task {
-                        guard graphs.isEmpty || (await ProStore.shared.allows()) else { return }
+                        if !graphs.isEmpty { guard await ProStore.shared.allows() else { return } }
                         name = ""
                         naming = true
                     }
