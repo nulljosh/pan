@@ -10,7 +10,7 @@ struct ContentView: View {
     @State private var transform = GraphTransform()
     @State private var exportedImage: ExportedGraph?
     /// iPhone: the equation sheet's height. Starts at a third so the plot shows above it.
-    @State private var detent: PresentationDetent = .fraction(0.34)
+    @State private var detent: PresentationDetent = UserDefaults.standard.bool(forKey: "list") ? .large : .fraction(0.34) // `-list YES`, for tests
     /// Sliders whose play button is on, and the values they are sweeping through. Kept out of
     /// the row text so a playing slider does not rewrite and save it sixty times a second.
     @State private var playing: Set<String> = []
@@ -199,7 +199,7 @@ struct ContentView: View {
     /// Pausing writes the slider's current value back into its row, once.
     private func togglePlay(_ name: String) {
         guard playing.remove(name) != nil else {
-            playing.insert(name)
+            Task { if await ProStore.shared.allows() { playing.insert(name) } }
             return
         }
         guard let value = animated.removeValue(forKey: name),

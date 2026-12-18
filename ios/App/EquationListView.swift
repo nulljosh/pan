@@ -5,6 +5,7 @@ import SwiftUI
 struct EquationListView: View {
     @Binding var equations: [Equation]
     @State private var patternCategory = patternCategories[0]
+    @ObservedObject private var pro = ProStore.shared
     let onChange: () -> Void
     var playing: Set<String> = []
     var animated: [String: Double] = [:]
@@ -30,8 +31,11 @@ struct EquationListView: View {
             .buttonStyle(.plain)
             .padding(.top, 2)
 
+            SavedGraphsView(equations: $equations, onChange: onChange)
             examples
+            ProCard()
         }
+        .proPlans($pro.showingPlans)   // here and not on the window: on a phone this list is already a sheet
     }
 
     private var examples: some View {
@@ -83,7 +87,12 @@ struct EquationListView: View {
 
             FlowRow(spacing: 6) {
                 ForEach(patterns.filter { $0.category == patternCategory }, id: \.name) { pattern in
-                    Button { pattern.rows.forEach(append) } label: {
+                    Button {
+                        Task {   // the first category is free
+                            guard pattern.category == patternCategories[0] || (await pro.allows()) else { return }
+                            pattern.rows.forEach(append)
+                        }
+                    } label: {
                         Text(pattern.name)
                             .font(Theme.font(13))
                             .foregroundStyle(Theme.secondary)

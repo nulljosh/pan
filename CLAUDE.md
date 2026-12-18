@@ -39,6 +39,10 @@ is evaluating their own expression in their own tab.
 npx wrangler pages dev   # Pages project is "grapher", NOT "pan" — see wrangler.toml
 ```
 
+## Pan Pro (Apple apps, from 2.1.0)
+
+`AppPro.swift` is the same file in every app; `PanPro.swift` has this app's words, saved graphs and the Pro card. Pro: more than one saved graph, playing sliders, patterns outside the first category. On a phone the list is already a sheet, so the plans open from the list, not the window. Keep `ios/UITests/Pan.storekit` the same as App Store Connect. Money: `MONEY.md`.
+
 ## iOS + macOS
 
 Native SwiftUI app in `ios/` (xcodegen), both destinations from one target via

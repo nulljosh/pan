@@ -1,10 +1,12 @@
 Note: no karma/flair gate, public post fine any time. Founder framing, revenue angle welcome.
 
-Title: Took my graphing calculator from free to $0.99 on the App Store, kept the web free
+Title: My graphing calculator went from $0.99 back to free, with a small Pro plan
 
 Body:
-Pan started as a side project, a graphing calculator I built because I wanted something that opened instantly and didn't need an account. It's been free since launch. This month I moved the App Store version to a one-time $0.99 and kept the web version free. Anyone who already had it keeps it free, only new installs pay.
+Pan is a graphing calculator I built because I wanted something that opened instantly and didn't need an account. I tried $0.99 upfront on the App Store. Now it's free again, with Pan Pro for $1.99 a month or $14.99 a year: more than one saved graph, sliders that play by themselves and every ready-made pattern. The graphing itself is all free, and anyone who had the app before keeps everything.
 
-The idea is simple: a tool people use once and keep is worth a small upfront price, and the free web version stays as the trial. It's a native SwiftUI app on iOS and Mac, plotting equations including implicit ones like x^2 + y^2 = 25 with a marching squares tracer, all computed on the device.
+It's a native SwiftUI app on iOS and Mac, plotting equations including implicit ones like x^2 + y^2 = 25 with a marching squares tracer, all on the device.
 
-Watching App Store sales now to see if this pricing sticks. Curious how other solo builders have priced a small utility app after giving it away free for a while.
+Curious how other solo builders price a small utility like this.
+
+https://pan.jaybulb.com

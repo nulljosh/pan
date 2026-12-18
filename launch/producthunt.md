@@ -8,7 +8,7 @@ Description (159): Plot several equations at once, including implicit ones like 
 
 Topics: Education, Math, Developer Tools
 
-Pricing: $0.99 on the App Store. Free on web.
+Pricing: Free on the App Store and the web, with an optional Pan Pro.
 
 Links
 Web: https://pan.jaybulb.com
@@ -21,4 +21,4 @@ Hi, I'm Josh, I built Pan.
 
 I needed a grapher for Pre-Calc that opened instantly, worked offline and did not want an account. Pan is that. Type equations, they plot together, pan and zoom, everything computed locally, including implicit equations traced with marching squares. There is also an API and an MCP endpoint if you want to graph from code or from an AI assistant.
 
-$0.99 on the App Store, free on web. Happy to answer anything.
+Free on the App Store and the web. Happy to answer anything.

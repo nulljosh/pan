@@ -1,6 +1,6 @@
 # Pan privacy policy
 
-Last updated 21 October 2026. The same policy is on the web at https://pan.jaybulb.com/app/privacy.html.
+Last updated 18 December 2026. The same policy is on the web at https://pan.jaybulb.com/app/privacy.html.
 
 Pan is a graphing calculator that runs on your device. It has no accounts, no ads, no analytics and no tracking.
 
@@ -10,9 +10,13 @@ Nothing. No personal data, no usage data, no device identifiers, no crash report
 
 ## Your equations
 
-On iPhone, iPad and Mac, your equations are saved on your device so they are still there next time. They never leave it. Delete the app and they are gone.
+On iPhone, iPad and Mac, your equations and the graphs you save are kept on your device so they are still there next time. They never leave it. Delete the app and they are gone.
 
 On the web, your equations live in the open tab and are not saved or sent anywhere. The web app remembers one thing in your browser's storage: that you have seen its short tour.
+
+## Pan Pro
+
+Pan Pro is sold through the App Store on iPhone, iPad and Mac. Apple takes the payment; we never see your card, name or address. The app asks Apple on your device whether Pro is active and sends that answer nowhere.
 
 ## The website and the API
 
