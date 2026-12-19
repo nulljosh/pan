@@ -31,7 +31,6 @@ Each item lands on web, iOS and Mac together. Submit 2.0.0 once all are in and 1
 2.0.0 is in App Review on iOS and Mac (1.2.6 was pulled and folded in). The web is live with v3 to v5 and the patterns; native 3.0.0 ships once 2.0.0 clears. Light mode follows the system setting on all three. The landing hero is now the live app, deployed 2026-10-21.
 
 ## iOS 2.0.1 rejected (2026-11-11)
-- [ ] iOS 2.0.1 rejected 2026-11-10 under 2.3.8 (store and device names differed). Name fixed to Conics on 2026-11-13; resubmitted 2026-11-21 after the reply, see Ingested 2026-11-13.
 
 ## Store rename to Pan (after 2.0.0 clears review)
 
@@ -85,16 +84,11 @@ jaybulb.com purchase. Not a blocker for current work.
   - Out of scope for now: 3D, the geometry tool, actions and tickers.
 
 ## Ingested 2026-11-13
-- [ ] Finish the rename sweep with the `rename` skill: repo, README, landing, pan.jaybulb.com, docs. Store and device already say Conics.
 
 ## Ingested 2026-11-18
 
 ## Ingested 2026-11-23
 
-- [ ] **Pan**: Awesome app
-  - What’s the next steps?
-  - /loop to v10 etc?
-  - While running /mobbin etc?
 
 ## Ingested 2026-12-07
 - [ ] (Note "Conics") Stale name.
