@@ -92,3 +92,7 @@ jaybulb.com purchase. Not a blocker for current work.
 
 ## Ingested 2026-12-07
 - [ ] (Note "Conics") Stale name.
+
+## Ingested 2026-12-22
+- [ ] (Note "Conic") Needs splash screen.
+- [ ] (Note "Conic") Landing page refresh.
