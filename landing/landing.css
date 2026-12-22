@@ -127,6 +127,7 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--ring); outline-of
 .prod p:not(.label) { color: var(--sub); font-size: 15px; line-height: 22px; }
 .prod a { color: var(--accent); font-size: 15px; text-decoration: none; }
 .prod a:hover { text-decoration: underline; }
+.pats .prods { margin-top: var(--sp-7); row-gap: var(--sp-7); }
 
 .plats { border-top: 1px solid var(--line); }
 .plat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); margin-top: var(--sp-7); text-align: center; }
