@@ -22,7 +22,7 @@ One major per batch, same rule as above: all three platforms, tests, live check,
 
 ## 2.1.0 Pan Pro
 - [ ] Built: saved graphs, playing sliders and patterns. Submit in its turn (one submission a week); the iPhone draft in App Store Connect is 2.0.2, rename it to 2.1.0
-- [ ] Saved graphs on the web too (native only for now)
+- [x] Saved graphs on the web too (kept in the browser, no limit since the web has no Pro). The privacy pages still need to say so before this deploys.
 
 ## v2.0.0 (Desmos basics), started 2026-10-21
 Each item lands on web, iOS and Mac together. Submit 2.0.0 once all are in and 1.2.6 has cleared review.
