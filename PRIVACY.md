@@ -12,7 +12,7 @@ Nothing. No personal data, no usage data, no device identifiers, no crash report
 
 On iPhone, iPad and Mac, your equations and the graphs you save are kept on your device so they are still there next time. They never leave it. Delete the app and they are gone.
 
-On the web, your equations live in the open tab and are not saved or sent anywhere. The web app remembers one thing in your browser's storage: that you have seen its short tour.
+On the web, your equations are not sent anywhere. Graphs you save are kept in your browser's storage on your device, until you delete them or clear the site's data. The web app also remembers that you have seen its short tour.
 
 ## Pan Pro
 
