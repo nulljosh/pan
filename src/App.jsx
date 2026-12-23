@@ -1,6 +1,8 @@
 import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import Graph from './components/Graph.jsx';
 import EquationList from './components/EquationList.jsx';
+import SavedGraphs from './components/SavedGraphs.jsx';
+import { toRows } from './utils/saved.js';
 import { evaluate, parseSlider, buildScope } from './utils/evaluate.js';
 import { colorAt } from './utils/colors.js';
 import { parseListDef, expandRow, evaluateRow } from './utils/lists.js';
@@ -114,6 +116,13 @@ export default function App() {
     return id;
   }, []);
 
+  // A saved graph replaces the rows, and drops dragged values that would override its sliders.
+  const handleOpen = useCallback((rows) => {
+    setEquations(rows.map(({ expr, color, hidden }) => ({ ...makeEq(nextId++, expr), color, hidden })));
+    setSliderValues({});
+    setPlaying({});
+  }, []);
+
   useWebMCP({
     equations,
     addEquation: handleAdd,
@@ -157,6 +166,8 @@ export default function App() {
             playing={playing}
             onTogglePlay={handleTogglePlay}
           />
+
+          <SavedGraphs rows={() => toRows(equations, sliderValues)} onOpen={handleOpen} />
 
           <div className="glass-card" style={{ marginTop: 12 }}>
             <div className="card-title">Quick examples</div>
