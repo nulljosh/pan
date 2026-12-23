@@ -32,8 +32,6 @@ Each item lands on web, iOS and Mac together. Submit 2.0.0 once all are in and 1
 
 ## iOS 2.0.1 rejected (2026-11-11)
 
-## Store rename to Pan (after 2.0.0 clears review)
-
 ## Done, grapher -> curvely hostname rename
 
 Done 2026-08-27: Pages custom domain `curvely.heyitsmejosh.com` added to the `grapher`
