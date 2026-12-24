@@ -21,7 +21,7 @@ No paid API. The math runs on the device. The only server is a stateless evaluat
 ## Where we are
 
 - 2026-09-20: price set to $0.99.
-- 2026-10-21: renamed to Pan everywhere except the store listing, which still says Curvely (root CLAUDE.md).
+- 2026-10-21: renamed to Pan everywhere except the store listing, which is live as Pan Graphing as of 2026-12-22.
 - Revenue: no verified number (the App Store Connect key cannot read sales yet).
 
 ## Change it
