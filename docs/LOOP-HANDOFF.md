@@ -11,9 +11,9 @@ Joshua's `/loop` for Pan. It works down `roadmap.md` one major version at a time
 - The repo is nulljosh/pan, public, Apache 2.0, checked out at `~/Documents/Code/pan`. Labs no longer tracks it. CI was green on web tests, Swift checks and docs.
 - The landing hero is the live app in a frame above a blue title strip, with the Pan engraving in its own band above the footer. Deployed and verified live.
 - The App Store privacy URL is curvely.jaybulb.com/privacy.html, which still serves.
-- Name as of 2026-12-22: the store listing is Pan Graphing, with 2.0.1 live on iPhone and Mac. `ios/App/Info.plist` still says Conics. Apple rejected an earlier iOS 2.0.1 build under 2.3.8 because the store and device names did not match, so Joshua needs to settle the device name before 2.1.0 is sent.
+- Name as of 2026-12-22: the store listing is Pan Graphing, with 2.0.1 live on iPhone and Mac. The exact name Pan was tried first and Apple refused it (issue #2). `ios/App/Info.plist` still says Conics. Apple rejected an earlier iOS 2.0.1 build under 2.3.8 because the store and device names did not match, so Joshua needs to settle the device name before 2.1.0 is sent.
 - Everything is Pan as of 2026-10-21: repo, folder, pan.jaybulb.com, landing, web app, native product name, font and icon bundle. Kept on purpose: bundle IDs, the Android package, the grapher Pages project, the curvely localStorage key, and the old curvely. and tangent. hosts. The App Store listing says Pan Graphing (see above).
-- Roadmap ingested from Apple Notes on 2026-10-21: the store name (P1, waits on Apple accepting Pan), an odd scroll where the equation sheet sits over the graph (P2), and a gap list against Desmos (P2).
+- Roadmap ingested from Apple Notes on 2026-10-21: the store name (P1, settled as Pan Graphing, see above), an odd scroll where the equation sheet sits over the graph (P2), and a gap list against Desmos (P2).
 - The roadmap runs to v100. v6 is the next open version.
 
 ## Next, in order
