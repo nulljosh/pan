@@ -21,7 +21,6 @@ One major per batch, same rule as above: all three platforms, tests, live check,
 - v91-100 Finish: themes, an accessibility audit to AAA, 30 languages, onboarding tour, sonification v2, a scientific calculator mode, unit conversions, a finance mode, performance budget in CI, and a v100 retrospective on the landing.
 
 ## 2.1.0 Pan Pro
-- [ ] Built: saved graphs, playing sliders and patterns. Submit in its turn (one submission a week); the iPhone draft in App Store Connect is 2.0.2, rename it to 2.1.0
 - [x] Saved graphs on the web too (kept in the browser, no limit since the web has no Pro). The privacy pages say so (2026-12-23).
 
 ## v2.0.0 (Desmos basics), started 2026-10-21
