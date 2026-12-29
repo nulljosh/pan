@@ -42,7 +42,11 @@ struct SavedGraph: Codable, Identifiable {
     }
 
     static func load() -> [SavedGraph] {
-        file.flatMap { try? Data(contentsOf: $0) }.flatMap { try? JSONDecoder().decode([SavedGraph].self, from: $0) } ?? []
+        guard let file, let data = try? Data(contentsOf: file) else { return [] }
+        if let graphs = try? JSONDecoder().decode([SavedGraph].self, from: data) { return graphs }
+        // Keep a copy of a file we cannot read, so the next save cannot destroy it.
+        try? FileManager.default.copyItem(at: file, to: file.appendingPathExtension("unreadable-\(Int(Date().timeIntervalSince1970))"))
+        return []
     }
 
     static func save(_ graphs: [SavedGraph]) {
