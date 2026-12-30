@@ -6,7 +6,7 @@ Joshua's `/loop` for Pan. It works down `roadmap.md` one major version at a time
 
 ## Where things stand
 
-- 2.0.1 is live on iPhone and Mac. iOS 2.1.0 (Pan Pro) has been waiting for review since 2026-12-28, but that build has the old icon and says Conics under it. Build 202612292330 has the new icon and says Pan. It still has to be attached: pull 2.1.0 from review, swap the build, submit again. The one-submission-a-week gate is blocked, so that needs Joshua's yes. The Mac has no 2.1.0 yet.
+- 2.0.1 is live on iPhone and Mac. iOS 2.1.0 was resubmitted on 2026-12-29 with build 202612292330 (new icon, says Pan on the phone) and both Pan Pro subscriptions, and is waiting for review. The Mac has no 2.1.0 yet.
 - 3.0 is built and committed on all three surfaces: v3 functions, v4 lists and ranges, v5 slider bounds and a play button, and 85 one-tap patterns in 11 categories. The web is live. Native 3.0.0 waits for 2.0.0 to clear.
 - The repo is nulljosh/pan, public, Apache 2.0, checked out at `~/Documents/Code/pan`. Labs no longer tracks it. CI was green on web tests, Swift checks and docs.
 - The landing was rebuilt on 2026-12-29 around the new icon: type an equation and a ball rolls on it, the live app in a window, and a footer with sliders.

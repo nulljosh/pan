@@ -21,7 +21,6 @@ One major per batch, same rule as above: all three platforms, tests, live check,
 - v91-100 Finish: themes, an accessibility audit to AAA, 30 languages, onboarding tour, sonification v2, a scientific calculator mode, unit conversions, a finance mode, performance budget in CI, and a v100 retrospective on the landing.
 
 ## 2.1.0 Pan Pro
-- [ ] iOS: swap in build 202612292330 (new icon, says Pan on the phone) and submit again.
 - [ ] Mac 2.1.0 with the new icon.
 
 ## v2.0.0 (Desmos basics), started 2026-10-21
