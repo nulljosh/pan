@@ -22,9 +22,14 @@ enum Store {
 
     static func load() -> [Equation]? {
         guard let url = fileURL,
-              let data = try? Data(contentsOf: url),
-              let saved = try? JSONDecoder().decode([Saved].self, from: data),
-              !saved.isEmpty else { return nil }
+              let data = try? Data(contentsOf: url)
+        else { return nil }
+        guard let saved = try? JSONDecoder().decode([Saved].self, from: data) else {
+            // Keep a copy of a file we cannot read, so the next save cannot destroy it.
+            try? FileManager.default.copyItem(at: url, to: url.appendingPathExtension("unreadable-\(Int(Date().timeIntervalSince1970))"))
+            return nil
+        }
+        guard !saved.isEmpty else { return nil }
         return saved.map {
             var equation = Equation(source: $0.source, colorIndex: $0.colorIndex)
             equation.hidden = $0.hidden ?? false
