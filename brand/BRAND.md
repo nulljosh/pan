@@ -1,9 +1,9 @@
 # Pan brand kit and design system
 
-a sine wave with one plotted point
+an orange ball at the top of a white curve, on blue graph paper
 
 ## The mark
-One bold flat white glyph on an accent gradient tile. No text, no outline, no emblem.
+The whole tile is the picture. No text, no outline, no emblem. The landing page brings it to life (`landing/scene.js`).
 
 - `../Pan.icon` is the source of truth (Icon Composer). Light and dark fills are set in it.
 - `../icon.svg` is the flat copy for READMEs (shown at 80 px). `icon-1024.png` is the App Store icon, no alpha.
@@ -14,7 +14,9 @@ One bold flat white glyph on an accent gradient tile. No text, no outline, no em
 | Role | Value |
 |---|---|
 | Accent | `#0f86c9` |
-| Gradient top | `#38c8f0` |
+| Sky, top to bottom | `#22d3ee` to `#0477b8` |
+| Ball | `#ffb020` |
+| Ink, buttons | `#03325c` |
 | Text | `#1d1d1f` light, `#f5f5f7` dark |
 | Background | `#ffffff` light, `#000000` dark |
 | Surface | `#f5f5f7` light, `#1c1c1e` dark |

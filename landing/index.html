@@ -4,150 +4,129 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Pan. Type an equation, watch it draw.</title>
-<meta name="description" content="A graphing calculator that stays out of the way. Plot several equations at once, pan and zoom the plane, and read values straight off the curve. Free in the browser, native on iPhone, iPad and Mac.">
-<meta name="theme-color" content="#fdfdfd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#050505" media="(prefers-color-scheme: dark)">
+<meta name="description" content="A graphing calculator that stays out of the way. Plot several equations at once, pan and zoom the plane, and read values straight off the curve. In the browser, and native on iPhone, iPad and Mac.">
+<meta name="theme-color" content="#22d3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07507f" media="(prefers-color-scheme: dark)">
 <meta name="apple-itunes-app" content="app-id=6794988370">
 <link rel="canonical" href="https://pan.jaybulb.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pan">
 <meta property="og:title" content="Pan. Type an equation, watch it draw.">
 <meta property="og:description" content="Plot several equations at once, pan and zoom the plane, and read values straight off the curve.">
 <meta property="og:url" content="https://pan.jaybulb.com/">
-<meta property="og:image" content="https://pan.jaybulb.com/og.png">
+<meta property="og:image" content="https://pan.jaybulb.com/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://pan.jaybulb.com/og.png">
+<meta name="twitter:image" content="https://pan.jaybulb.com/og.png?v=3">
 <link rel="stylesheet" href="landing.css">
-<link rel="stylesheet" href="hero.css">
 <script src="landing.js" defer></script>
-<script src="hero.js" defer></script>
+<script src="scene.js" type="module"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav glass" aria-label="Site">
-  <nav class="nav-links" aria-label="Main">
-    <a href="#features">Features</a>
-    <a href="#agents">Agents</a>
-    <a href="#get">Get it</a>
-  </nav>
-  <a class="nav-brand" href="#top" aria-label="Pan home"><img src="icon.svg" alt="" width="28" height="28"><span>Pan</span></a>
-  <div class="nav-end"><a class="btn btn-solid" href="/app/">Open app</a></div>
+<header class="nav" aria-label="Site">
+  <a class="nav-brand" href="#main" aria-label="Pan, top of the page"><img src="icon.svg" alt="" width="28" height="28"><span>Pan</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="#app">The app</a><a href="#patterns">Patterns</a><a href="#get">Get it</a><a href="#agents">Developers</a></nav>
+  <a class="btn btn-small" href="/app/">Open Pan</a>
 </header>
 
-<!-- Art: Pan pursuing Syrinx into the reeds that become his pipes, engraved by Bernard Picart (1733, Rijksmuseum, CC0), the scene without its frame,
-     dithered to a halftone mask by hand. -->
-<main id="top">
-<section class="phero" id="hero">
-  <!-- The real thing behind the copy: equations typed and graphed live on Pan's plane, a slider sweeping. Decoration only. -->
-  <div class="hero-bg" aria-hidden="true" inert><svg class="plane" id="plane"></svg><div class="eqs" id="eqs"></div></div>
-  <div class="hero-copy center">
-    <p class="label">Pan, a graphing calculator</p>
-    <h1 class="hero-h1">Type an equation. Watch it draw.</h1>
-    <p class="lead">Functions, lists, sliders and 85 patterns. It graphs as you type.</p>
-    <div class="cta"><a class="btn btn-solid" href="/app/">Open Pan</a></div>
-    <p class="fine">Free on the web, iPhone, iPad and Mac.</p>
+<main id="main">
+<section class="hero sky">
+  <canvas id="hero-scene" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <h1>Type an equation. <span>Watch it draw.</span></h1>
+    <p>Pan is a graphing calculator for iPhone, iPad, Mac and the web.</p>
+    <div class="ask">
+      <label for="eq">y =</label>
+      <input id="eq" value="1.6sin(x)" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="60" aria-label="An equation in x" aria-describedby="eq-say">
+      <a class="btn" id="eq-open" href="/app/">Open in Pan</a>
+    </div>
+    <p class="say" id="eq-say" role="status"></p>
+  </div>
+  <p class="hint">Tap the graph to drop a ball.</p>
+</section>
+
+<section class="sec" id="app">
+  <h2>This is the real app.</h2>
+  <p class="sub">Type in it, drag it, zoom it. Nothing to install.</p>
+  <div class="window">
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Pan</span></div>
+    <iframe src="/app/" title="Pan, the web app" loading="lazy"></iframe>
   </div>
 </section>
 
-<section class="band" id="features">
-  <div class="band-head">
-    <div class="art art-bg" data-curves="beat cos damp" aria-hidden="true"></div>
-    <div class="band-copy reveal">
-      <p class="label">Plot anything</p>
-      <h2>Read a curve</h2>
-      <p>Stack equations, drag the plane, read values straight off the line.</p>
-    </div>
-  </div>
-  <div class="frows">
-    <article class="frow reveal"><div class="art" data-curves="sin cos" aria-hidden="true"></div><div><p class="label">Equations</p><h3>Several at once</h3><p>Give each its own colour and see how the curves relate.</p></div></article>
-    <article class="frow reveal"><div class="art" data-curves="tanh" aria-hidden="true"></div><div><p class="label">Plane</p><h3>Pan and zoom</h3><p>Drag the plane, pinch or scroll to zoom, double tap to reset. The axes relabel as you go.</p></div></article>
-    <article class="frow reveal"><div class="art" data-curves="parab abs" aria-hidden="true"></div><div><p class="label">Native</p><h3>Real SwiftUI on Apple platforms</h3><p>Equations stay between launches. The graph exports as a PNG through the share sheet.</p></div></article>
-  </div>
-  <div class="cells">
-    <article class="cell reveal"><p class="label">Web</p><h3>Nothing to install</h3><p>Open the page and start plotting.</p></article>
-    <article class="cell reveal"><p class="label">Light and dark</p><h3>Easy on the eyes</h3><p>Follows your system, with glass panels that let the graph show through.</p></article>
-    <article class="cell reveal"><p class="label">Open</p><h3>Open source</h3><p>No ads, no account, no tracking.</p></article>
+<section class="sec" id="patterns">
+  <h2>85 patterns, one tap each.</h2>
+  <p class="sub">Pick one and it opens in Pan with its equations, ready to change.</p>
+  <div class="pats">
+      <a class="pat" href="/app/?pattern=Butterfly"><span class="art" data-pattern="butterfly" aria-hidden="true"></span><b>Butterfly</b><code>r = e^sin(θ) − 2cos(4θ) + …</code></a>
+      <a class="pat" href="/app/?pattern=Sunflower"><span class="art" data-pattern="sunflower" aria-hidden="true"></span><b>Sunflower</b><code>300 points, one golden angle</code></a>
+      <a class="pat" href="/app/?pattern=Heart"><span class="art" data-pattern="heart" aria-hidden="true"></span><b>Heart</b><code>(2sin(t)^3, …)</code></a>
+      <a class="pat" href="/app/?pattern=Rose"><span class="art" data-pattern="rose" aria-hidden="true"></span><b>Rose</b><code>r = 3cos(kθ)</code></a>
+      <a class="pat" href="/app/?pattern=Spirograph"><span class="art" data-pattern="spirograph" aria-hidden="true"></span><b>Spirograph</b><code>(2cos(t) + 2.5cos(2t/3), …)</code></a>
+      <a class="pat" href="/app/?pattern=Harmonograph"><span class="art" data-pattern="harmonograph" aria-hidden="true"></span><b>Harmonograph</b><code>(3e^(−0.04t) sin(2t), …)</code></a>
   </div>
 </section>
 
-<section class="sec pats" id="patterns">
-  <div class="wrap center">
-    <div class="reveal">
-      <p class="label">85 patterns</p>
-      <h2>Start with a shape</h2>
-      <p class="body">Each one is a tap away in the web app. The equations land in your list, ready to change.</p>
-    </div>
-    <div class="prods">
-      <article class="prod reveal"><div class="art" data-pattern="butterfly" aria-hidden="true"></div><p class="label">Flowers</p><h3>Butterfly</h3><p><code>r = e^sin(theta) - 2cos(4theta) + sin((2theta - pi)/24)^5</code></p></article>
-      <article class="prod reveal"><div class="art" data-pattern="sunflower" aria-hidden="true"></div><p class="label">Flowers</p><h3>Sunflower</h3><p><code>(0.2 sqrt(n) cos(2pi n/phi^2), 0.2 sqrt(n) sin(2pi n/phi^2))</code></p></article>
-      <article class="prod reveal"><div class="art" data-pattern="spirograph" aria-hidden="true"></div><p class="label">Spirographs</p><h3>Spirograph</h3><p><code>(2cos(t) + 2.5cos(2t/3), 2sin(t) - 2.5sin(2t/3))</code></p></article>
-      <article class="prod reveal"><div class="art" data-pattern="rose" aria-hidden="true"></div><p class="label">Flowers</p><h3>Rose</h3><p><code>r = 3cos(k theta)</code></p></article>
-      <article class="prod reveal"><div class="art" data-pattern="heart" aria-hidden="true"></div><p class="label">Hearts</p><h3>Heart</h3><p><code>(sin(t)^3 * 2, (13cos(t) - 5cos(2t) - 2cos(3t) - cos(4t))/8)</code></p></article>
-      <article class="prod reveal"><div class="art" data-pattern="harmonograph" aria-hidden="true"></div><p class="label">Lissajous</p><h3>Harmonograph</h3><p><code>(3e^(-0.04t) sin(2t), 3e^(-0.04t) sin(3t + 1))</code></p></article>
-    </div>
-    <div class="cta"><a class="btn btn-solid" href="/app/">Try a pattern</a></div>
+<section class="sec">
+  <h2>It does the fiddly parts.</h2>
+  <div class="cards">
+    <article class="card tint"><h3>Reads the curve for you.</h3><p>Roots, peaks and crossings show up as dots. Point at one, or tap it, to see the numbers.</p></article>
+    <article class="card tint"><h3>Letters become sliders.</h3><p>Write a = 3 and drag it. Every curve that uses a moves with it.</p></article>
+    <article class="card"><h3>Any kind of equation.</h3><p>Functions, polar, parametric, circles and shaded inequalities, all on one graph.</p></article>
+    <article class="card"><h3>Keeps your graphs.</h3><p>Save one by name and open it later. On Apple devices, share it as a picture.</p></article>
+    <article class="card"><h3>Leaves you alone.</h3><p>No ads and no account. The maths runs on your own device.</p></article>
   </div>
 </section>
 
-<section class="sec field" id="agents">
-  <div class="wrap center">
-    <div class="reveal">
-      <i class="mark" aria-hidden="true"></i>
-      <p class="label">An API and an MCP server</p>
-      <h2>Curves on call</h2>
-      <p class="body">Scripts and agents can evaluate expressions too. The API is stateless and nothing is stored.</p>
-    </div>
-    <div class="stage term-stage reveal">
-      <div class="art art-bg" data-curves="cubic sin" aria-hidden="true"></div>
-      <figure class="term glass" aria-label="Evaluating x squared over HTTP">
-<pre><span class="dim">$</span> curl -X POST pan.jaybulb.com/api/evaluate \
+<section class="sec" id="get">
+  <h2>Get Pan.</h2>
+  <p class="sub">One app for iPhone, iPad and Mac. Everything else can use the web.</p>
+  <div class="get">
+    <a class="badge" href="https://apps.apple.com/app/id6794988370"><img src="badges/app-store.svg" alt="Download on the App Store" height="48"></a>
+    <a class="badge" href="https://apps.apple.com/app/id6794988370"><img src="badges/mac-app-store.svg" alt="Download on the Mac App Store" height="48"></a>
+    <a class="btn" href="/app/">Open on the web</a>
+  </div>
+</section>
+
+<section class="sec deep" id="agents">
+  <h2>Your code can graph too.</h2>
+  <p class="sub">A small HTTP API and an MCP server. Nothing you send is stored.</p>
+  <pre tabindex="0" aria-label="Evaluating x squared over HTTP"><code>$ curl -X POST https://pan.jaybulb.com/api/evaluate \
     -d '{"expr":"x^2","xValues":[0,1,2]}'
-<span class="dim">points</span>  (0, 0)  (1, 1)  (2, 4)</pre>
-        <figcaption>One call, three points.</figcaption>
-      </figure>
-    </div>
-    <div class="prods">
-      <article class="prod reveal"><div class="art" data-curves="parab" aria-hidden="true"></div><p class="label">HTTP</p><h3>Evaluate and sample</h3><p>Syntax, evaluate and sample endpoints.</p><a href="/api/syntax">/api/syntax &rarr;</a></article>
-      <article class="prod reveal"><div class="art" data-curves="damp" aria-hidden="true"></div><p class="label">MCP</p><h3>Pan MCP server</h3><p>JSON-RPC at /mcp. No session, no SDK.</p><a href="https://github.com/nulljosh/pan/blob/main/functions/mcp.js">functions/mcp.js &rarr;</a></article>
-      <article class="prod reveal"><div class="art" data-curves="beat" aria-hidden="true"></div><p class="label">WebMCP</p><h3>Drive the open app</h3><p>Plot, edit and clear equations from an agent.</p><a href="https://github.com/nulljosh/pan/blob/main/docs/API.md">docs/API.md &rarr;</a></article>
-    </div>
-  </div>
+<span>points  (0, 0)  (1, 1)  (2, 4)</span></code></pre>
+  <p class="links"><a href="/api/syntax">What it understands</a><a href="https://github.com/nulljosh/pan/blob/main/docs/API.md">Read the API docs</a></p>
 </section>
 
-<section class="sec plats" id="get">
-  <div class="wrap center">
-    <p class="label reveal">Get it</p>
-    <h2 class="reveal">Everywhere you plot</h2>
-    <p class="body reveal">Free on the web, iPhone, iPad and Mac.</p>
-    <div class="plat-row">
-      <div class="reveal glass"><small>iOS 17 and up</small><b>iPhone</b><p>A native app, and it runs on iPad too.</p><a class="badge" href="https://apps.apple.com/app/id6794988370"><img src="badges/app-store.svg" alt="Download on the App Store" height="48"></a></div>
-      <div class="reveal glass"><small>macOS 14 and up</small><b>Mac</b><p>Native, Apple silicon and Intel.</p><a class="badge" href="https://apps.apple.com/app/id6794988370"><img src="badges/mac-app-store.svg" alt="Download on the Mac App Store" height="48"></a></div>
-      <div class="reveal glass"><small>Any browser</small><b>Web</b><p>On Windows, Android and Linux, open it and install from the browser.</p><a class="btn btn-solid" href="/app/">Open the web app</a></div>
-    </div>
-  </div>
+<section class="sec faq" id="faq">
+  <h2>Questions</h2>
+  <details><summary>Does it work without a connection?</summary><p>The iPhone, iPad and Mac apps do. They work everything out on the device.</p></details>
+  <details><summary>What does it cost?</summary><p>The web app costs nothing. The Apple apps do too, and Pan Pro adds more saved graphs, sliders that play by themselves and every pattern.</p></details>
+  <details><summary>Is there an Android or Windows app?</summary><p>Open the web app there and install it from the browser menu.</p></details>
 </section>
-<section class="hero-band gods" id="gods">
-  <div class="spot" aria-hidden="true"></div>
-</section>
-
-<section class="faq" id="faq"><style>.faq{max-width:720px;margin:0 auto;padding:64px 20px}.faq h2{font-size:28px;line-height:1.2;font-weight:600;margin:0 0 20px}.faq details{border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);padding:16px 0}.faq details:last-child{border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent)}.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";opacity:.6}.faq details[open] summary::after{content:"\2212"}.faq p{margin:12px 0 0;opacity:.75;line-height:1.5}</style><h2>FAQ</h2><details><summary>What is Pan?</summary><p>A graphing calculator that stays out of the way. Plot several equations at once, pan and zoom the plane, and read values straight off the curve.</p></details><details><summary>What does it cost?</summary><p>Free in the browser and on iPhone, iPad and Mac. In the Apple apps, Pan Pro adds more saved graphs, sliders that play and every pattern for $1.99 a month or $14.99 a year, after 3 free days.</p></details><details><summary>Is there a native app?</summary><p>Yes, for iPhone, iPad and Mac.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Pan?", "acceptedAnswer": {"@type": "Answer", "text": "A graphing calculator that stays out of the way. Plot several equations at once, pan and zoom the plane, and read values straight off the curve."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Free in the browser."}}, {"@type": "Question", "name": "Is there a native app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for iPhone, iPad and Mac."}}]}</script></section>
 </main>
 
-<footer class="foot" id="footer">
-  <div class="foot-top">
-    <div class="foot-brand"><img src="icon.svg" alt="" width="40" height="40"><b>Pan</b><p>Type an equation. Watch it draw.</p></div>
-    <nav class="foot-cols" aria-label="Footer">
-      <div><p class="label">Pan</p><a href="https://apps.apple.com/app/id6794988370">App Store</a><a href="/app/">Web app</a><a href="#features">Features</a><a href="#patterns">Patterns</a><a href="#agents">Agents</a></div>
-      <div><p class="label">Source</p><a href="https://github.com/nulljosh/pan">GitHub</a><a href="https://github.com/nulljosh/pan/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/nulljosh/pan/blob/main/WHITEPAPER.md">Whitepaper</a><a href="https://github.com/nulljosh/pan/blob/main/SECURITY.md">Security</a><a href="/app/privacy.html">Privacy</a></div>
-      <div><p class="label">More</p><a href="https://github.com/nulljosh/pan/issues">Report a bug</a><a href="https://jaybulb.com">More apps</a><a href="#top">Back to top</a></div>
-    </nav>
+<footer class="foot sky">
+  <div class="foot-in">
+    <form class="play" id="foot-play">
+      <output id="foot-eq" for="fa fb">y = 1.2 sin(0.9x)</output>
+      <label for="fa">a</label><input id="fa" name="a" type="range" min="-2.4" max="2.4" step="0.1" value="1.2">
+      <label for="fb">b</label><input id="fb" name="b" type="range" min="0.2" max="2" step="0.1" value="0.9">
+      <button class="btn" type="submit">Drop some balls</button>
+    </form>
   </div>
-  <div class="word-band" aria-hidden="true"><canvas></canvas></div>
-  <p class="legal">Pan v{{VERSION}} &middot; Apache 2.0 &middot; &copy; 2026 Joshua Trommel &middot; <a href="/app/privacy.html">Privacy</a></p>
+  <canvas id="foot-scene" aria-hidden="true"></canvas>
+  <div class="foot-base">
+    <nav class="foot-cols" aria-label="Footer">
+      <div><b>Pan</b><a href="/app/">Web app</a><a href="https://apps.apple.com/app/id6794988370">App Store</a><a href="#patterns">Patterns</a><a href="brand.html">Brand kit</a></div>
+      <div><b>Developers</b><a href="https://github.com/nulljosh/pan/blob/main/docs/API.md">API and MCP</a><a href="https://github.com/nulljosh/pan">Source</a><a href="https://github.com/nulljosh/pan/blob/main/CHANGELOG.md">Changelog</a><a href="https://github.com/nulljosh/pan/blob/main/WHITEPAPER.md">Whitepaper</a></div>
+      <div><b>Help</b><a href="https://github.com/nulljosh/pan/issues">Report a bug</a><a href="/app/privacy.html">Privacy</a><a href="https://github.com/nulljosh/pan/blob/main/SECURITY.md">Security</a></div>
+      <div><b>More</b><a href="https://jaybulb.com">More apps</a><a href="#main">Back to top</a></div>
+    </nav>
+    <p class="legal">Pan v{{VERSION}} &middot; Apache 2.0 &middot; &copy; 2026 Joshua Trommel</p>
+  </div>
 </footer>
-
-<script src="footer-band.js" defer></script>
 </body>
 </html>

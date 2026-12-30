@@ -94,7 +94,11 @@ AppIcon asset catalog at `ios/App/Assets.xcassets/AppIcon.appiconset` (1024×102
 
 ## Landing
 
-`landing/` (index.html, landing.css, landing.js, footer-band.js, art/, fonts/), after the Hermes landing: halftone Pan (Picart engraving, Rijksmuseum, CC0) dithered with `dither.py` logic, curves drawn in JS, the real app in an iframe on the blue stage. `npm run build` copies it over `dist/`. QA: `node scripts/qa-web.mjs` against `python3 -m http.server 4173 -d dist`.
+`landing/` is built around the icon and laid out like Joshua Tree's page. `scene.js` is the graph paper, the curve and the balls (hero: type an equation, footer: drag the sliders, tap either to drop a ball). `expr.js` reads y = f(x). `landing.js` draws the six patterns. The live app sits in an iframe window. `npm run build` copies it over `dist/`. QA: `node scripts/qa-web.mjs` against `python3 -m http.server 4173 -d dist`.
+
+Links into the app: `/app/?q=y = sin(x)` and `/app/?pattern=Heart`. `src/utils/link.js` only passes a `q` that `landing/expr.js` can read, because anyone can write a link and mathjs in the browser has no fence. Keep it that way.
+
+A push deploys nothing: `npm run build && npx wrangler pages deploy --project-name grapher --branch main`.
 
 ## Key files
 

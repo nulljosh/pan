@@ -8,6 +8,10 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="landing.css">
 <style>
+/* this page still uses the older spacing names */
+:root{--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-8:64px;--sp-9:96px;--r-sq:12px;--r-icon:22.5%;--display:var(--font);--surface:var(--card);--band:#0477b8;--band-line:rgba(255,255,255,.3);--band-sub:#d3e8f6;--band-art:#8cc7ea;--grain:none}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}.kit h1,.kit h2{text-align:left}.label{margin-bottom:12px;color:var(--sub);font-size:15px;font-weight:600}.body{max-width:560px;margin-top:24px;color:var(--sub)}.btn-ghost{background:var(--card);color:var(--text)}
+.glass{background:color-mix(in srgb,var(--bg) 52%,transparent);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border:1px solid rgba(255,255,255,.3)}.legal{color:var(--sub)}
 .kit h2{font-size:clamp(40px,6vw,72px);margin-bottom:var(--sp-6)}
 .kit section{padding:var(--sp-8) 0;border-top:1px solid var(--line)}
 .sizes{display:flex;align-items:flex-end;gap:var(--sp-5);flex-wrap:wrap}
@@ -27,22 +31,24 @@
 </style>
 </head>
 <body>
-<header class="nav glass" aria-label="Site"><nav class="nav-links"><a href="./">Home</a></nav><a class="nav-brand" href="./"><img src="icon.svg" alt="" width="28" height="28"><span>Pan</span></a><div class="nav-end"><a class="btn btn-solid" href="/app/">Open app</a></div></header>
+<header class="nav"><a class="nav-brand" href="./"><img src="icon.svg" alt="" width="28" height="28"><span>Pan</span></a><a class="btn btn-small" href="/app/">Open Pan</a></header>
 <main class="wrap kit" style="padding-top:var(--sp-9)">
 <p class="label">Brand kit</p>
 <h1 style="font-size:clamp(56px,10vw,140px)">Pan</h1>
-<p class="lead" style="margin-left:0">A sine wave with one plotted point, in white on a blue tile. Type is Pan Sans. Panels are glass.</p>
+<p class="lead" style="margin-left:0">An orange ball at the top of a white curve, on blue graph paper. Type is Pan Sans. Panels are glass.</p>
 
-<section><p class="label">The mark</p><h2>One curve, one point</h2>
+<section><p class="label">The mark</p><h2>One curve, one ball</h2>
 <div class="sizes"><figure><img src="icon-1024.png" width="256" height="256" alt="Pan icon"><span>256</span></figure><figure><img src="icon-1024.png" width="128" height="128" alt=""><span>128</span></figure><figure><img src="icon-1024.png" width="60" height="60" alt=""><span>60</span></figure><figure><img src="icon-1024.png" width="29" height="29" alt=""><span>29</span></figure><figure><img src="icon-1024.png" width="16" height="16" alt=""><span>16</span></figure></div>
-<p class="body">Bold flat glyph, no text, no outline. Clear space is the stroke width. Smallest size 16.</p>
-<div class="dl" style="margin-top:var(--sp-5)"><a class="btn btn-solid" href="icon-1024.png" download>Icon 1024 png</a><a class="btn btn-ghost" href="mark.svg" download>Mark svg</a><a class="btn btn-ghost" href="icon.svg" download>Icon svg</a></div></section>
+<p class="body">The tile is the picture: no text, no outline. The flat mark is for one-colour use. Smallest size 16.</p>
+<div class="dl" style="margin-top:var(--sp-5)"><a class="btn" href="icon-1024.png" download>Icon 1024 png</a><a class="btn btn-ghost" href="mark.svg" download>Mark svg</a><a class="btn btn-ghost" href="icon.svg" download>Icon svg</a></div></section>
 
-<section><p class="label">Colour</p><h2>Blue, and not much else</h2>
+<section><p class="label">Colour</p><h2>Sky blue, one orange ball</h2>
 <div class="sw">
 <div style="background:#0f86c9;color:#fff"><b>Accent</b>#0f86c9</div>
-<div style="background:#38c8f0;color:#05212e"><b>Gradient top</b>#38c8f0</div>
-<div style="background:#0b6ba8;color:#fff"><b>Band, buttons</b>#0b6ba8</div>
+<div style="background:#22d3ee;color:#03325c"><b>Sky, top</b>#22d3ee</div>
+<div style="background:#0477b8;color:#fff"><b>Sky, bottom</b>#0477b8</div>
+<div style="background:#ffb020;color:#2b1500"><b>Ball</b>#ffb020</div>
+<div style="background:#03325c;color:#fff"><b>Ink, buttons</b>#03325c</div>
 <div style="background:#4fb3ea;color:#05212e"><b>Accent text, dark</b>#4fb3ea</div>
 <div style="background:#fbfbfd;color:#1d1d1f"><b>Graph, light</b>#fbfbfd</div>
 <div style="background:#1d1d1f;color:#fbfbfd"><b>Text, light</b>#1d1d1f</div>
@@ -58,13 +64,12 @@
 <div class="dl" style="margin-top:var(--sp-5)"><a class="btn btn-ghost" href="fonts/PanSans-Regular.woff2" download>Regular woff2</a><a class="btn btn-ghost" href="fonts/OFL.txt">OFL license</a></div></section>
 
 <section><p class="label">Glass</p><h2>Panes that let the graph through</h2>
-<div class="pane"><div class="g glass"><p class="label" style="margin-bottom:var(--sp-3)">Equations</p><div class="btn btn-ghost" style="width:100%;border-radius:999px;height:48px;justify-content:flex-start;padding:0 var(--sp-4);font-family:var(--font);text-transform:none;letter-spacing:0;font-size:16px">sin(x)</div><a class="btn btn-solid" href="#">Add equation</a></div></div>
+<div class="pane"><div class="g glass"><p class="label" style="margin-bottom:var(--sp-3)">Equations</p><div class="btn btn-ghost" style="width:100%;border-radius:999px;height:48px;justify-content:flex-start;padding:0 var(--sp-4);font-family:var(--font);text-transform:none;letter-spacing:0;font-size:16px">sin(x)</div><a class="btn" href="#">Add equation</a></div></div>
 <p class="body">Liquid Glass on iOS 26 and macOS 26, a blurred material before that, backdrop-filter on the web. A lit top edge and a hairline. Never a drop shadow.</p></section>
 
 <section><p class="label">Space and shape</p><h2>The shared system</h2>
 <p class="body" style="margin-top:0">8 point grid. Controls are 48 point capsules. Cards 28, grouped lists 20, icon 22.5 percent. Motion is 0.2 s ease and honours reduced motion.</p></section>
 </main>
-<footer class="foot"><p class="legal">&copy; 2026 Joshua Trommel &middot; Apache 2.0 &middot; <a href="./">Pan</a></p></footer>
-<script src="landing.js" defer></script>
+<footer style="padding:24px"><p class="legal">&copy; 2026 Joshua Trommel &middot; Apache 2.0 &middot; <a href="./">Pan</a></p></footer>
 </body>
 </html>

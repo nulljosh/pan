@@ -8,17 +8,16 @@ import { colorAt } from './utils/colors.js';
 import { parseListDef, expandRow, evaluateRow } from './utils/lists.js';
 import { useWebMCP } from './lib/webmcp.js';
 import { PATTERNS, PATTERN_CATEGORIES } from './utils/patterns.js';
+import { rowsFromLink } from './utils/link.js';
 
-let nextId = 3;
 
 function makeEq(id, expr = '') {
   return { id, expr, ...evaluateRow(expr), color: colorAt(id - 1) };
 }
 
-const INITIAL = [
-  makeEq(1, 'x^2'),
-  makeEq(2, 'sin(x)'),
-];
+const linked = rowsFromLink(window.location.search);
+const INITIAL = (linked ?? ['x^2', 'sin(x)']).map((expr, i) => makeEq(i + 1, expr));
+let nextId = INITIAL.length + 1;
 
 export default function App() {
   const [equations, setEquations] = useState(INITIAL);

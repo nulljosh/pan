@@ -4,6 +4,9 @@
 
 Curvely is now Pan. Repo, site, landing, web app, native product name, brand font and icon bundle are renamed. The App Store listing is called Pan Graphing. Bundle IDs, the Android package, the `grapher` Pages project and the old `curvely.jaybulb.com` host stay as they were.
 
+- Landing: rebuilt around the new icon. Type an equation and the ball rolls on it, and the footer has sliders to play with
+- Web: links can open an equation or a pattern in the app
+- iPhone and iPad: the name under the icon is Pan (it said Conics)
 - Web: save graphs by name in the browser, then open or delete them
 - Landing: the live app is the hero, a Picart engraving of Pan sits at the bottom where Apollo was, official App Store and Mac App Store badges
 - Landing: a patterns section, six of the app's 85 patterns drawn from their own equations

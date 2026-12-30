@@ -2,13 +2,18 @@
 <!-- Source of landing/og.png. Serve the repo root (python3 -m http.server 4180) and screenshot at 1200x630:
      chrome --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=landing/og.png http://localhost:4180/scripts/og.html -->
 <style>
-@font-face { font-family: "Pan Sans"; src: url("../landing/fonts/PanSans-ExtraLight.woff2"); font-weight: 200; }
-@font-face { font-family: "Pan Sans"; src: url("../landing/fonts/PanSans-Medium.woff2"); font-weight: 500; }
+@font-face { font-family: "Pan Sans"; src: url("../landing/fonts/PanSans-Bold.woff2"); font-weight: 700; }
 html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-body { position: relative; background: #1d77b0; font-family: "Pan Sans", sans-serif; color: #fff; }
-.art { position: absolute; inset: 0; background: #7ab9e3; opacity: .8; -webkit-mask: url(../landing/art/pan.png) 60% 42% / cover no-repeat; mask: url(../landing/art/pan.png) 60% 42% / cover no-repeat; }
-.label { position: absolute; left: 62px; top: 388px; font-weight: 500; font-size: 17px; letter-spacing: .1em; color: #d3e8f6; }
-h1 { position: absolute; left: 62px; top: 408px; margin: 0; font-weight: 200; font-size: 198px; line-height: 1; letter-spacing: -.005em; }
-img { position: absolute; right: 48px; bottom: 56px; width: 120px; height: 120px; border-radius: 22.5%; }
+body { position: relative; font: 700 40px/1.2 "Pan Sans", sans-serif; color: #03325c; }
+svg { position: absolute; inset: 0; }
+h1 { position: absolute; left: 64px; top: 28px; margin: 0; font-size: 150px; line-height: 1.1; letter-spacing: -.05em; }
+p { position: absolute; left: 70px; top: 196px; margin: 0; letter-spacing: -.02em; }
 </style>
-<div class="art"></div><p class="label">GRAPHING CALCULATOR</p><h1>PAN</h1><img src="../landing/icon.svg" alt="">
+<svg width="1200" height="630" viewBox="0 0 1200 630"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#0477B8"/></linearGradient>
+<radialGradient id="o" cx=".36" cy=".3" r=".75"><stop stop-color="#FFE9A8"/><stop offset=".35" stop-color="#FFB020"/><stop offset="1" stop-color="#E05A00"/></radialGradient>
+<pattern id="p" width="75" height="75" patternUnits="userSpaceOnUse"><path d="M0 0H75M0 0V75" stroke="#fff" stroke-width="4" opacity=".24"/></pattern></defs>
+<rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#p)"/>
+<path id="c" d="M-60 440C80 440 160 570 330 570C560 570 620 300 820 300C1010 300 1080 500 1260 520" fill="none" stroke="#fff" stroke-width="60"/><path d="M-60 440C80 440 160 570 330 570C560 570 620 300 820 300C1010 300 1080 500 1260 520V700H-60Z" fill="#03325C" opacity=".28"/>
+<path d="M-60 440C80 440 160 570 330 570C560 570 620 300 820 300C1010 300 1080 500 1260 520" fill="none" stroke="#fff" stroke-width="60"/>
+<circle cx="820" cy="172" r="98" fill="url(#o)"/><ellipse cx="785" cy="131" rx="30" ry="19" fill="#fff" opacity=".75" transform="rotate(-30 785 131)"/></svg>
+<h1>Pan</h1><p>Type an equation.<br>Watch it draw.</p>
