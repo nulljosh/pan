@@ -14,22 +14,32 @@
 		1E594DB054E74A10813DE749 /* PanSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B887867DB94F7D14EED731D9 /* PanSans-Medium.ttf */; };
 		2B9F9BF2B1C1A2A8E3B9C4D6 /* Rows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1216A4B72D2BBBF8EAC585CF /* Rows.swift */; };
 		366480F8B5467F0269DAA286 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = EF3E56A483F712B02ABC23CA /* OFL.txt */; };
+		3798399FB1BB5D7D4EE6C69C /* PanWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCA16A2DEBFD0A6EC86C2BAF /* PanWatchApp.swift */; };
 		3A62A93A1D017F23D9623420 /* Patterns.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F64824113629562BB02B66 /* Patterns.swift */; };
 		423ED4A3183D015BE1632B37 /* GrapherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33BAF1566E5B65359A8E905E /* GrapherApp.swift */; };
+		42B3ECB58FE551A57CFA2966 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E514657EE9AE2EDAA1F6A510 /* ContentView.swift */; };
 		476653002BAA07389E40B45F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1582ADCBFF6E67489C16C613 /* Theme.swift */; };
 		4C748C21C0A054F9C8C9B0A4 /* PanPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = F408F7D4BFCE2E5126CD28F0 /* PanPro.swift */; };
 		50D2EF1116576A815C3AF5FE /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6CC8C7CA5884B6BA3B46864 /* Palette.swift */; };
+		55843F495124EBA79CCCEE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6340D5AE388AE3DFBBE3E3D4 /* Assets.xcassets */; };
 		5779EEA71A44B81BC95120C5 /* KeyPoints.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13C9947303ADCACBB286235F /* KeyPoints.swift */; };
+		5A909766596776E6DDA0547D /* PlotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA1E91A4FE37EFEE8268D8C /* PlotView.swift */; };
 		5E7785FFA3405BDE4F9B2AC9 /* Lists.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DC5445519395497C6E4E954 /* Lists.swift */; };
+		700882DCFD532BE52FECE1C6 /* CurvePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6081A6F0DF2C975F4A171FB /* CurvePageView.swift */; };
 		70D1D8A270C979B9D809EA45 /* EquationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF61276498AC7273D2C00E08 /* EquationListView.swift */; };
 		763E36341BDD9B3EE84E54FF /* Equation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3D37B8DDED0C07F3A300D17 /* Equation.swift */; };
 		7DB8D3B0EFBCEA3705C6BEEB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58B7D3F2C4A21689E3CBCC64 /* ContentView.swift */; };
 		8BF5F7FD1A1297391D89738C /* PanSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D899087C83E390BF8AA8E2A1 /* PanSans-Regular.ttf */; };
+		8CC0E8922F1678C23479E9B5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA955F568929110EC0EE7425 /* Theme.swift */; };
 		93006C91181C749E48F4C26D /* AppPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB54F370802EEFC6CF7AF71 /* AppPro.swift */; };
+		A5C79DAA4F4002B617B2CAAD /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A684C16D99DBC53DEF23DD /* Palette.swift */; };
 		B0744CE193139FF2780911A3 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CC04F055DA6F14A6AB946D /* Store.swift */; };
+		B71B7B921CF2C3971402A127 /* Presets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 307FFEE8C08DEB89FACC925F /* Presets.swift */; };
 		BDE5EA8CB870B36594AA188F /* GraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0960079B53E2D11FDF65AEEF /* GraphView.swift */; };
 		C6003C42AFC98C6417B60593 /* Pan.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 281AA24067C3CF8CAAF59179 /* Pan.storekit */; };
+		D592C35561A87183F545B0EE /* PanWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AEDE8CCB5D59F5820770F9C7 /* PanWatch.app */; platformFilters = (ios, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		EA43A0C6E9323A27ED60BF3F /* PanSans-Semibold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1CEB7E1FA6ED9824E522A105 /* PanSans-Semibold.ttf */; };
+		F98FDC46FCF75C417F0EEEF7 /* Expression.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2032D8B6BD73E56D86B5B5 /* Expression.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -40,7 +50,28 @@
 			remoteGlobalIDString = 6065910EB0C4B01B6E310464;
 			remoteInfo = "Grapher-iOS";
 		};
+		9E935D1AB7D2AE8F1DAF17B1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A075AE80EA1C63E5573E4FA2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 936FF42E82A70F7D67657E04;
+			remoteInfo = PanWatch;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		447DB9B051315A633210C26F /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				D592C35561A87183F545B0EE /* PanWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		0960079B53E2D11FDF65AEEF /* GraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphView.swift; sourceTree = "<group>"; };
@@ -52,21 +83,31 @@
 		1CEB7E1FA6ED9824E522A105 /* PanSans-Semibold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PanSans-Semibold.ttf"; sourceTree = "<group>"; };
 		281AA24067C3CF8CAAF59179 /* Pan.storekit */ = {isa = PBXFileReference; path = Pan.storekit; sourceTree = "<group>"; };
 		2DC5445519395497C6E4E954 /* Lists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lists.swift; sourceTree = "<group>"; };
+		307FFEE8C08DEB89FACC925F /* Presets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Presets.swift; sourceTree = "<group>"; };
 		33BAF1566E5B65359A8E905E /* GrapherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrapherApp.swift; sourceTree = "<group>"; };
 		37F64824113629562BB02B66 /* Patterns.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Patterns.swift; sourceTree = "<group>"; };
 		58B7D3F2C4A21689E3CBCC64 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5D2032D8B6BD73E56D86B5B5 /* Expression.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expression.swift; sourceTree = "<group>"; };
+		6340D5AE388AE3DFBBE3E3D4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9AA1E91A4FE37EFEE8268D8C /* PlotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlotView.swift; sourceTree = "<group>"; };
 		A3D37B8DDED0C07F3A300D17 /* Equation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Equation.swift; sourceTree = "<group>"; };
 		A6CC8C7CA5884B6BA3B46864 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		AA955F568929110EC0EE7425 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		ACB54F370802EEFC6CF7AF71 /* AppPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPro.swift; sourceTree = "<group>"; };
 		AE1C63A1BCCEBBD832628DE5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AEDE8CCB5D59F5820770F9C7 /* PanWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PanWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AEEE028BDA5B5BFB0FA22153 /* Expression.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expression.swift; sourceTree = "<group>"; };
 		B887867DB94F7D14EED731D9 /* PanSans-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PanSans-Medium.ttf"; sourceTree = "<group>"; };
 		C1F29FE8F58495B83C60B6D7 /* Grapher-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "Grapher-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CBD862E69EA2241DB146619E /* PNG.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PNG.swift; sourceTree = "<group>"; };
 		CC6FA10311B773A1610E81D7 /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
+		D6081A6F0DF2C975F4A171FB /* CurvePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurvePageView.swift; sourceTree = "<group>"; };
 		D899087C83E390BF8AA8E2A1 /* PanSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PanSans-Regular.ttf"; sourceTree = "<group>"; };
+		DCA16A2DEBFD0A6EC86C2BAF /* PanWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanWatchApp.swift; sourceTree = "<group>"; };
 		E028DE18C65072E61850906F /* PanUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PanUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E514657EE9AE2EDAA1F6A510 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		EF3E56A483F712B02ABC23CA /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		F2A684C16D99DBC53DEF23DD /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
 		F408F7D4BFCE2E5126CD28F0 /* PanPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanPro.swift; sourceTree = "<group>"; };
 		FF61276498AC7273D2C00E08 /* EquationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquationListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -77,8 +118,20 @@
 			children = (
 				C1F29FE8F58495B83C60B6D7 /* Grapher-iOS.app */,
 				E028DE18C65072E61850906F /* PanUITests.xctest */,
+				AEDE8CCB5D59F5820770F9C7 /* PanWatch.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		371B79089B17E22C21C6B193 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5D2032D8B6BD73E56D86B5B5 /* Expression.swift */,
+				F2A684C16D99DBC53DEF23DD /* Palette.swift */,
+				307FFEE8C08DEB89FACC925F /* Presets.swift */,
+				AA955F568929110EC0EE7425 /* Theme.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 		5C0DB00E89FC5F22AB560701 /* App */ = {
@@ -107,11 +160,25 @@
 			path = App;
 			sourceTree = "<group>";
 		};
+		818035F9EDAA5B9E879D2778 /* watchos */ = {
+			isa = PBXGroup;
+			children = (
+				6340D5AE388AE3DFBBE3E3D4 /* Assets.xcassets */,
+				E514657EE9AE2EDAA1F6A510 /* ContentView.swift */,
+				DCA16A2DEBFD0A6EC86C2BAF /* PanWatchApp.swift */,
+				371B79089B17E22C21C6B193 /* Models */,
+				D560423AF4CDEB07523C70CA /* Views */,
+			);
+			name = watchos;
+			path = ../watchos;
+			sourceTree = "<group>";
+		};
 		907B0D1631AC1C4A4DF92FCB = {
 			isa = PBXGroup;
 			children = (
 				5C0DB00E89FC5F22AB560701 /* App */,
 				97231AF614D9E48704330BBB /* UITests */,
+				818035F9EDAA5B9E879D2778 /* watchos */,
 				21F97B5F39C2E08A6A4F0A8E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -123,6 +190,15 @@
 				CC6FA10311B773A1610E81D7 /* PaywallTests.swift */,
 			);
 			path = UITests;
+			sourceTree = "<group>";
+		};
+		D560423AF4CDEB07523C70CA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D6081A6F0DF2C975F4A171FB /* CurvePageView.swift */,
+				9AA1E91A4FE37EFEE8268D8C /* PlotView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 		F70268AD292ED5372DCBE500 /* Fonts */ = {
@@ -145,16 +221,36 @@
 			buildPhases = (
 				EDED671BCAF41EDEE35222E5 /* Sources */,
 				C0342F46F0063E6281DB7D92 /* Resources */,
+				447DB9B051315A633210C26F /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B9475C463D3640F121A6F974 /* PBXTargetDependency */,
 			);
 			name = "Grapher-iOS";
 			packageProductDependencies = (
 			);
 			productName = "Grapher-iOS";
 			productReference = C1F29FE8F58495B83C60B6D7 /* Grapher-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		936FF42E82A70F7D67657E04 /* PanWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39B6856B88C23BD19EC2C2B0 /* Build configuration list for PBXNativeTarget "PanWatch" */;
+			buildPhases = (
+				50A8EC4D79FA86D291241896 /* Sources */,
+				C6F5CA01442B85C83AD6C94E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PanWatch;
+			packageProductDependencies = (
+			);
+			productName = PanWatch;
+			productReference = AEDE8CCB5D59F5820770F9C7 /* PanWatch.app */;
 			productType = "com.apple.product-type.application";
 		};
 		BC1F92FFFEEF7E3063381BD6 /* PanUITests */ = {
@@ -189,6 +285,10 @@
 						DevelopmentTeam = QMM486NPYC;
 						ProvisioningStyle = Automatic;
 					};
+					936FF42E82A70F7D67657E04 = {
+						DevelopmentTeam = QMM486NPYC;
+						ProvisioningStyle = Automatic;
+					};
 					BC1F92FFFEEF7E3063381BD6 = {
 						TestTargetID = 6065910EB0C4B01B6E310464;
 					};
@@ -208,6 +308,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				936FF42E82A70F7D67657E04 /* PanWatch */,
 				6065910EB0C4B01B6E310464 /* Grapher-iOS */,
 				BC1F92FFFEEF7E3063381BD6 /* PanUITests */,
 			);
@@ -235,9 +336,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		C6F5CA01442B85C83AD6C94E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55843F495124EBA79CCCEE9F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		50A8EC4D79FA86D291241896 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42B3ECB58FE551A57CFA2966 /* ContentView.swift in Sources */,
+				700882DCFD532BE52FECE1C6 /* CurvePageView.swift in Sources */,
+				F98FDC46FCF75C417F0EEEF7 /* Expression.swift in Sources */,
+				A5C79DAA4F4002B617B2CAAD /* Palette.swift in Sources */,
+				3798399FB1BB5D7D4EE6C69C /* PanWatchApp.swift in Sources */,
+				5A909766596776E6DDA0547D /* PlotView.swift in Sources */,
+				B71B7B921CF2C3971402A127 /* Presets.swift in Sources */,
+				8CC0E8922F1678C23479E9B5 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		5D399D36701AF3F7B9551068 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -272,6 +396,14 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		B9475C463D3640F121A6F974 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilters = (
+				ios,
+			);
+			target = 936FF42E82A70F7D67657E04 /* PanWatch */;
+			targetProxy = 9E935D1AB7D2AE8F1DAF17B1 /* PBXContainerItemProxy */;
+		};
 		BCFEA9149310433800DCD981 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 6065910EB0C4B01B6E310464 /* Grapher-iOS */;
@@ -489,6 +621,44 @@
 			};
 			name = Release;
 		};
+		E14F1C9BAF52A52ECF67110D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pan;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nulljosh.grapher;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.grapher.watchos;
+				PRODUCT_NAME = Pan;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		F9E4AF1ED299C9DEB8A4626C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Pan;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.nulljosh.grapher;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nulljosh.grapher.watchos;
+				PRODUCT_NAME = Pan;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -497,6 +667,15 @@
 			buildConfigurations = (
 				C68AFCB30FF7A79389FF4B08 /* Debug */,
 				48138A6501744B5E39C9A9C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		39B6856B88C23BD19EC2C2B0 /* Build configuration list for PBXNativeTarget "PanWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E14F1C9BAF52A52ECF67110D /* Debug */,
+				F9E4AF1ED299C9DEB8A4626C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
