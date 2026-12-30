@@ -21,7 +21,8 @@ One major per batch, same rule as above: all three platforms, tests, live check,
 - v91-100 Finish: themes, an accessibility audit to AAA, 30 languages, onboarding tour, sonification v2, a scientific calculator mode, unit conversions, a finance mode, performance budget in CI, and a v100 retrospective on the landing.
 
 ## 2.1.0 Pan Pro
-- [x] Saved graphs on the web too (kept in the browser, no limit since the web has no Pro). The privacy pages say so (2026-12-23).
+- [ ] iOS: swap in build 202612292330 (new icon, says Pan on the phone) and submit again.
+- [ ] Mac 2.1.0 with the new icon.
 
 ## v2.0.0 (Desmos basics), started 2026-10-21
 Each item lands on web, iOS and Mac together. Submit 2.0.0 once all are in and 1.2.6 has cleared review.
@@ -88,7 +89,6 @@ jaybulb.com purchase. Not a blocker for current work.
 
 
 ## Ingested 2026-12-07
-- [ ] (Note "Conics") Stale name.
 
 ## Ingested 2026-12-22
 - [ ] (Note "Conic") Needs splash screen.
